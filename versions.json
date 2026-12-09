@@ -1,0 +1,9 @@
+{
+  "version": "v1.6.0",
+  "date": "2026-12-08",
+  "notes": "1. 新增课表体检：开学前扫一遍，节次/周次越界、同格重复、班级写法不一致都能查出来\n2. 新增课表导出 PNG / PDF：按数据重绘，放大不糊，可直接打印张贴\n3. 新增成绩数据体检面板：7 项指标 + 按影响程度分级的问题清单\n4. 表格支持点表头排序、右键菜单、Ctrl+C 复制到 Excel\n5. 设置页可检查更新；授权到期前 7 天会提醒",
+  "url": "https://pan.baidu.com/s/1t2pZv-SDHeJ8BGllGBhW7A?pwd=Zian",
+  "pwd": "Zian",
+  "min_supported": "v1.4.0",
+  "force": false
+}
